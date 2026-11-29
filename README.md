@@ -31,15 +31,6 @@ security, and optimization** intersect.
 - Building projects and experimenting with new ideas
 - Looking for **Summer 2027 internships**
 
-### `interests`
-
-- Machine learning & applied AI
-- Cybersecurity and systems
-- Algorithms and optimization
-- Software engineering
-
----
-
 <div align="center">
   <sub>creating, experimenting, and continuously learning.</sub>
 </div>
