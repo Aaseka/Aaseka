@@ -7,8 +7,7 @@
 
   `Python` `Machine Learning` `Backend` `Security`
 
-  [Website](https://aaseka.github.io/) ·
-  [GitHub](https://github.com/aaseka)
+  [Website](https://aaseka.github.io/)
 </div>
 
 ---
