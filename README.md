@@ -2,8 +2,7 @@
   <img src="./assets/ambient.gif" width="480" alt="Ambient animation" />
 
   # Aashish Sekar
-<img width="500" height="272" alt="image" src="https://github.com/user-attachments/assets/265c7b6c-f6ca-4515-b9bd-be85e31e44ef" />
-
+  
   **Math @ Waterloo · Developer · Builder**
 
   `Python` `Machine Learning` `Backend` `Security`
